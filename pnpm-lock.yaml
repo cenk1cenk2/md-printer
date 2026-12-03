@@ -232,7 +232,7 @@ importers:
         version: link:../../templates/mail
       '@cenk1cenk2/oclif-common':
         specifier: ^8.0.6
-        version: 8.0.6(@listr2/manager@4.3.4(listr2@11.4.1))(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.12)(listr2@11.4.1)(yaml@2.9.1)
+        version: 8.0.6(@listr2/manager@4.3.4(listr2@11.4.1))(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.13)(listr2@11.4.1)(yaml@2.9.1)
       '@listr2/manager':
         specifier: ^4.3.4
         version: 4.3.4(listr2@11.4.1)
@@ -241,7 +241,7 @@ importers:
         version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
       '@oclif/core':
         specifier: ^5.1.12
-        version: 5.1.12
+        version: 5.1.13
       '@oclif/plugin-help':
         specifier: ^7.0.10
         version: 7.0.10
@@ -416,7 +416,7 @@ importers:
         version: 10.2.1
       oclif:
         specifier: ^6.0.15
-        version: 6.0.15(@types/node@26.6.11)(supports-color@8.1.1)
+        version: 6.0.18(@types/node@26.6.11)(supports-color@8.1.1)
       ts-node:
         specifier: ^10.9.2
         version: 10.9.2(@types/node@26.6.11)(typescript@6.0.3)
@@ -469,12 +469,12 @@ packages:
     resolution: {integrity: sha512-J2L1/AdkQOyAEt440r+U4vdh3UcyDk+ybwGd0hWLTNCbS+t2TykGcp3/tNK2H8zHjIzsrsF2B/5YiGCt5tl5yA==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-cloudfront@3.1181.0':
-    resolution: {integrity: sha512-Ie6/ezd/vzNCZvovL98poFDr9tEx2PGku2zUqFtnwVzAAEJ+2PLQRC4hYnzKZX4+tluqztHRCc87MIafNaHyPA==}
+  '@aws-sdk/client-cloudfront@3.1183.0':
+    resolution: {integrity: sha512-zOLNVhJZ/N0AlZ5yfVYcrFXiDi2vFHXagblfx+E3uPp32b4mABN0UtjAUWmh/KyCkVSQMsu+lGVr57d6cO6a0g==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-s3@3.1181.0':
-    resolution: {integrity: sha512-otQi/BLgF+hG9wZk9A+Q7pjAs1Di8SiqL+Epnbg5vZa17iVLe4SafM/iabRXwQZPVxLQcNNkuW7KzvMPbJtzOQ==}
+  '@aws-sdk/client-s3@3.1183.0':
+    resolution: {integrity: sha512-xKt74HAAMmqsQxLZVkQTwH55+ctLWsrpoKp05SPM2ZEBK5s3splXrUUQlwBpM+KMlxk1JktPdMy3e4N2rGz49A==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.981.2':
@@ -485,20 +485,20 @@ packages:
     resolution: {integrity: sha512-ZFIkIzLAiOLOakfrzUuOz938+AF+q4nc/MYINYwFlgBbl8CsI8ofJ8Ueh0/Pp7hXMJfpq10eJdnQ7aaE6kfikQ==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-http@3.972.88':
-    resolution: {integrity: sha512-92dpM3lwCyDjcDI3R+olUI2IG8R+qfUdnMQgxWZB4XM37P+N+oBaRd5xGc7uOH7FqMQY03XsrVKQeuWbPfIrKg==}
+  '@aws-sdk/credential-provider-http@3.972.89':
+    resolution: {integrity: sha512-vxYNKrLdpHz7PF6grBBAC9QIC5bK7sP7/SFdx0PewJwbQbjpjiR/JuNDzXQQr+ix9Pb5ABRm6HcO68Vu401JuQ==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-ini@3.973.32':
-    resolution: {integrity: sha512-MdIAf70d701Hj04Yo7AKqI1RfjTW5dFf+tEvUirYFMbs3NRHWiwqQj/C9wGFptZtmX+z/c57H3gQfzTt5Bsn8A==}
+  '@aws-sdk/credential-provider-ini@3.973.33':
+    resolution: {integrity: sha512-5h3d9kIhkUBWgzOMcmDSpnPxOKVWivwrdJe2K4E7D7n5sSJsYuBFkK6D5m2/KBnPpfcqYc/HIYfeRpQDFGVnOg==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/credential-provider-login@3.972.94':
     resolution: {integrity: sha512-sSq1PxdXT1kqR11/dRvE5AC2dEWMbYJCXzRU03Ulu4stu6vv08zju8uUNhVdqiIX+OrMIcEHHT1maLrUZDBGDA==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-node@3.972.99':
-    resolution: {integrity: sha512-AgS2qV8P9XmT4M44LfGcFtKbbt/yLgBydETKxPvqN9y7gMnKYv8GY+QfH7JsNvu6eQgDl600uAjvzC6K7ilkJQ==}
+  '@aws-sdk/credential-provider-node@3.972.100':
+    resolution: {integrity: sha512-7VCE4tJSre4xuC1M77AleZv0MPwQh/KfvozgYEbfqKAbfMhUYATRv011NZgqVn4Mf+4NeVZJ0NC3Ci8OagwHrg==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/credential-provider-process@3.972.86':
@@ -1083,8 +1083,8 @@ packages:
     resolution: {integrity: sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA==}
     engines: {node: '>= 20.19.0'}
 
-  '@oclif/core@5.1.12':
-    resolution: {integrity: sha512-t8W/ljOb9DIsFNXbfLU4UpZ8+C/X0QuvJOuQXQVCthiw5zSdwKnKoq7HmyBUJwwo28302eiN0rRj8vN9k1U1Mw==}
+  '@oclif/core@5.1.13':
+    resolution: {integrity: sha512-z6svVp70Jp2Cp6R9qDIfBKNKHZ3yEdG/NVviMheuuXnqizvrdBLRu9PySEkv0+6P/4wuUM3e0TyvLXe4Gjp/aQ==}
     engines: {node: '>=22.0.0'}
 
   '@oclif/plugin-help@7.0.10':
@@ -2532,8 +2532,8 @@ packages:
   flat-cache@6.1.23:
     resolution: {integrity: sha512-f++BY9pTk+983xK1FLzlLpmM0i0z+jHmx3QESGkURMXujQZz1k5wzwX6hjnQ8goaD0B+sYnDK1yZ6MTyZfUaqA==}
 
-  flatted@3.5.0:
-    resolution: {integrity: sha512-H1rcmGe7Uf0PeYcuqKoc+/0+b1QX5QEya1kPyJhx4JnZcQateq0R0MGBi6aHSPuptJ/EtnnP94/saw0M3pOJTw==}
+  flatted@3.5.1:
+    resolution: {integrity: sha512-qzp88St5qssOkS6hnWEvsFqE6SGoQtamMc6ghNo2s2idGn3rvHl/mdmLKQr5egZeVcqHfVCXtPoY+DP0flzPTg==}
 
   fontkit@1.9.0:
     resolution: {integrity: sha512-HkW/8Lrk8jl18kzQHvAw9aTHe1cqsyx5sDnxncx652+CIfhawokEPkeM3BoIC+z/Xv7a0yMr0f3pRRwhGH455g==}
@@ -2642,8 +2642,8 @@ packages:
     resolution: {integrity: sha512-c/c15i26VrJ4IRt5Z89DnIzCGDn9EcebibhAOjw5ibqEHsE1wLUgkPn9RDmNcUKyU87GeaL633nyJ+pplFR2ZQ==}
     engines: {node: '>=18'}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
     engines: {node: '>=18'}
 
   gopd@1.2.0:
@@ -3492,8 +3492,8 @@ packages:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
     engines: {node: '>=12.20.0'}
 
-  oclif@6.0.15:
-    resolution: {integrity: sha512-QT20PMJuFENBIrwSwfNS7q1kIg30vLWcClbA94+wjnzF4dEfnRMDhVHatG6l4jACdArmE24+KEVfxPgG/xZIvg==}
+  oclif@6.0.18:
+    resolution: {integrity: sha512-SsZvvgysBDyRoA4o8ugGmh0GrIfmnarvCVyVzDwFlVu73QBjR9s2/hh4fspRNYYjPwGtM24wdjJsD2LD5GF4vA==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -4585,10 +4585,10 @@ snapshots:
       '@smithy/types': 4.20.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-cloudfront@3.1181.0':
+  '@aws-sdk/client-cloudfront@3.1183.0':
     dependencies:
       '@aws-sdk/core': 3.981.2
-      '@aws-sdk/credential-provider-node': 3.972.99
+      '@aws-sdk/credential-provider-node': 3.972.100
       '@aws-sdk/types': 3.975.1
       '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.8.1
@@ -4596,11 +4596,11 @@ snapshots:
       '@smithy/types': 4.20.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-s3@3.1181.0':
+  '@aws-sdk/client-s3@3.1183.0':
     dependencies:
       '@aws-sdk/checksums': 3.1002.7
       '@aws-sdk/core': 3.981.2
-      '@aws-sdk/credential-provider-node': 3.972.99
+      '@aws-sdk/credential-provider-node': 3.972.100
       '@aws-sdk/middleware-sdk-s3': 3.972.92
       '@aws-sdk/signature-v4-multi-region': 3.996.52
       '@aws-sdk/types': 3.975.1
@@ -4629,7 +4629,7 @@ snapshots:
       '@smithy/types': 4.20.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-http@3.972.88':
+  '@aws-sdk/credential-provider-http@3.972.89':
     dependencies:
       '@aws-sdk/core': 3.981.2
       '@aws-sdk/types': 3.975.1
@@ -4639,11 +4639,11 @@ snapshots:
       '@smithy/types': 4.20.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-ini@3.973.32':
+  '@aws-sdk/credential-provider-ini@3.973.33':
     dependencies:
       '@aws-sdk/core': 3.981.2
       '@aws-sdk/credential-provider-env': 3.972.86
-      '@aws-sdk/credential-provider-http': 3.972.88
+      '@aws-sdk/credential-provider-http': 3.972.89
       '@aws-sdk/credential-provider-login': 3.972.94
       '@aws-sdk/credential-provider-process': 3.972.86
       '@aws-sdk/credential-provider-sso': 3.973.30
@@ -4664,11 +4664,11 @@ snapshots:
       '@smithy/types': 4.20.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-node@3.972.99':
+  '@aws-sdk/credential-provider-node@3.972.100':
     dependencies:
       '@aws-sdk/credential-provider-env': 3.972.86
-      '@aws-sdk/credential-provider-http': 3.972.88
-      '@aws-sdk/credential-provider-ini': 3.973.32
+      '@aws-sdk/credential-provider-http': 3.972.89
+      '@aws-sdk/credential-provider-ini': 3.973.33
       '@aws-sdk/credential-provider-process': 3.972.86
       '@aws-sdk/credential-provider-sso': 3.973.30
       '@aws-sdk/credential-provider-web-identity': 3.972.92
@@ -4797,7 +4797,7 @@ snapshots:
       '@typescript-eslint/parser': 8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       eslint: 10.16.0(jiti@2.7.0)(supports-color@8.1.1)
       eslint-plugin-import-x: 4.18.1(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)
-      globals: 17.14.0
+      globals: 17.15.0
       load-tsconfig: 0.2.5
       typescript-eslint: 8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
     optionalDependencies:
@@ -4823,12 +4823,12 @@ snapshots:
       '@fortawesome/fontawesome-free': 7.3.1
       svelte: 5.59.2(@typescript-eslint/types@8.74.0)
 
-  '@cenk1cenk2/oclif-common@8.0.6(@listr2/manager@4.3.4(listr2@11.4.1))(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.12)(listr2@11.4.1)(yaml@2.9.1)':
+  '@cenk1cenk2/oclif-common@8.0.6(@listr2/manager@4.3.4(listr2@11.4.1))(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.13)(listr2@11.4.1)(yaml@2.9.1)':
     dependencies:
       '@listr2/manager': 4.3.4(listr2@11.4.1)
       '@nestjs/common': 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
       '@nestjs/core': 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2)
-      '@oclif/core': 5.1.12
+      '@oclif/core': 5.1.13
       '@standard-schema/spec': 1.1.0
       cosmiconfig: 10.0.1
       dotenv: 18.0.10
@@ -5302,7 +5302,7 @@ snapshots:
 
   '@noble/hashes@2.4.0': {}
 
-  '@oclif/core@5.1.12':
+  '@oclif/core@5.1.13':
     dependencies:
       ansi-escapes: 4.3.2
       ansis: 3.17.0
@@ -5325,12 +5325,12 @@ snapshots:
 
   '@oclif/plugin-help@7.0.10':
     dependencies:
-      '@oclif/core': 5.1.12
+      '@oclif/core': 5.1.13
 
   '@oclif/plugin-not-found@4.0.7(@types/node@26.6.11)':
     dependencies:
       '@inquirer/prompts': 7.10.1(@types/node@26.6.11)
-      '@oclif/core': 5.1.12
+      '@oclif/core': 5.1.13
       ansis: 3.17.0
       fast-levenshtein: 3.0.0
     transitivePeerDependencies:
@@ -5338,7 +5338,7 @@ snapshots:
 
   '@oclif/plugin-warn-if-update-available@4.0.5(supports-color@8.1.1)':
     dependencies:
-      '@oclif/core': 5.1.12
+      '@oclif/core': 5.1.13
       ansis: 3.17.0
       debug: 4.4.3(supports-color@8.1.1)
       lodash: 4.18.1
@@ -6692,10 +6692,10 @@ snapshots:
   flat-cache@6.1.23:
     dependencies:
       cacheable: 2.5.0
-      flatted: 3.5.0
+      flatted: 3.5.1
       hookified: 1.15.1
 
-  flatted@3.5.0: {}
+  flatted@3.5.1: {}
 
   fontkit@1.9.0:
     dependencies:
@@ -6818,7 +6818,7 @@ snapshots:
 
   globals@16.5.0: {}
 
-  globals@17.14.0: {}
+  globals@17.15.0: {}
 
   gopd@1.2.0: {}
 
@@ -7855,14 +7855,14 @@ snapshots:
 
   obug@3.0.0: {}
 
-  oclif@6.0.15(@types/node@26.6.11)(supports-color@8.1.1):
+  oclif@6.0.18(@types/node@26.6.11)(supports-color@8.1.1):
     dependencies:
-      '@aws-sdk/client-cloudfront': 3.1181.0
-      '@aws-sdk/client-s3': 3.1181.0
+      '@aws-sdk/client-cloudfront': 3.1183.0
+      '@aws-sdk/client-s3': 3.1183.0
       '@inquirer/confirm': 3.2.0
       '@inquirer/input': 2.3.0
       '@inquirer/select': 2.5.0
-      '@oclif/core': 5.1.12
+      '@oclif/core': 5.1.13
       '@oclif/plugin-help': 7.0.10
       '@oclif/plugin-not-found': 4.0.7(@types/node@26.6.11)
       '@oclif/plugin-warn-if-update-available': 4.0.5(supports-color@8.1.1)
