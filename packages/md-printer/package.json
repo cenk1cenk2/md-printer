@@ -73,7 +73,7 @@
     "@tailwindcss/node": "^4.3.5",
     "@tailwindcss/oxide": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
-    "asn1js": "^3.1.0",
+    "asn1js": "^4.1.0",
     "change-case": "^5.4.4",
     "chokidar": "^6.0.0",
     "enhanced-resolve": "^5.27.0",
