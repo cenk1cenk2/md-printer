@@ -246,10 +246,10 @@ importers:
         specifier: ^7.0.10
         version: 7.0.10
       '@signpdf/placeholder-plain':
-        specifier: ^4.0.0
+        specifier: ^4.1.0
         version: 4.1.0(pdfkit@0.10.0)
       '@signpdf/utils':
-        specifier: ^4.0.0
+        specifier: ^4.1.0
         version: 4.1.0
       '@tailwindcss/node':
         specifier: ^4.3.5
