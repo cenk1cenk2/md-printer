@@ -76,7 +76,7 @@
     "asn1js": "^4.1.0",
     "change-case": "^5.4.4",
     "chokidar": "^6.0.0",
-    "enhanced-resolve": "^5.27.0",
+    "enhanced-resolve": "^5.27.1",
     "entities": "^9.0.0",
     "es-toolkit": "^1.53.2",
     "hast-util-from-html": "^2.1.0",
