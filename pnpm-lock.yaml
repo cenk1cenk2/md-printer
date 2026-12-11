@@ -270,7 +270,7 @@ importers:
         specifier: ^6.0.0
         version: 6.0.0
       enhanced-resolve:
-        specifier: ^5.27.1
+        specifier: ^5.27.2
         version: 5.27.2
       entities:
         specifier: ^9.0.0
@@ -360,7 +360,7 @@ importers:
         specifier: ^5.0.3
         version: 5.0.3
       svelte:
-        specifier: ^5.60.0
+        specifier: ^5.60.1
         version: 5.60.2(@typescript-eslint/types@8.75.0)
       tailwindcss:
         specifier: ^4.3.5
