@@ -232,10 +232,10 @@ importers:
         version: link:../../templates/mail
       '@cenk1cenk2/oclif-common':
         specifier: ^8.0.6
-        version: 8.0.6(@listr2/manager@4.3.4(listr2@11.4.1))(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.17)(listr2@11.4.1)(yaml@2.9.1)
+        version: 8.0.6(@listr2/manager@5.0.2(listr2@11.4.1))(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.17)(listr2@11.4.1)(yaml@2.9.1)
       '@listr2/manager':
-        specifier: ^4.3.4
-        version: 4.3.4(listr2@11.4.1)
+        specifier: ^5.0.2
+        version: 5.0.2(listr2@11.4.1)
       '@nestjs/common':
         specifier: ^12.6.3
         version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
@@ -1031,11 +1031,11 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@listr2/manager@4.3.4':
-    resolution: {integrity: sha512-5R0D10DI5jNBNpXu7vFfQkjihUFWkVKGcMEUGLsEbpvAM0oswZUlmVxPLY9QH6Fq1IqF2TZwZgK3xjUkDQy0ag==}
-    engines: {node: '>=22.13.0'}
+  '@listr2/manager@5.0.2':
+    resolution: {integrity: sha512-VNQlFhBgsvvqS6+gv1hiVAsSQjDR7dJk2JH55IFRCwTDHdtELCUoWc5TKN69aRWchiE9JFttRCn7drOs+5h8SA==}
+    engines: {node: ^22.24.0 || ^24.24.0 || >=26.15.0}
     peerDependencies:
-      listr2: ^11.0.0
+      listr2: ^12.0.0
 
   '@listr2/prompt-adapter-inquirer@4.3.4':
     resolution: {integrity: sha512-YUVWxHCRhhWkViokqbhCZDNrQ8aZ9q5Rh7XfZXWJGb60AtNvE17zceQl3f8MnGZyLonQdxo4vyWlQn/LVZuNRg==}
@@ -4922,9 +4922,9 @@ snapshots:
       '@fortawesome/fontawesome-free': 7.3.1
       svelte: 5.60.2(@typescript-eslint/types@8.75.0)
 
-  '@cenk1cenk2/oclif-common@8.0.6(@listr2/manager@4.3.4(listr2@11.4.1))(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.17)(listr2@11.4.1)(yaml@2.9.1)':
+  '@cenk1cenk2/oclif-common@8.0.6(@listr2/manager@5.0.2(listr2@11.4.1))(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.17)(listr2@11.4.1)(yaml@2.9.1)':
     dependencies:
-      '@listr2/manager': 4.3.4(listr2@11.4.1)
+      '@listr2/manager': 5.0.2(listr2@11.4.1)
       '@nestjs/common': 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
       '@nestjs/core': 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@oclif/core': 5.1.17
@@ -5361,7 +5361,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@listr2/manager@4.3.4(listr2@11.4.1)':
+  '@listr2/manager@5.0.2(listr2@11.4.1)':
     dependencies:
       listr2: 11.4.1
 
