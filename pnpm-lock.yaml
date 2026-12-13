@@ -232,10 +232,10 @@ importers:
         version: link:../../templates/mail
       '@cenk1cenk2/oclif-common':
         specifier: ^8.0.6
-        version: 8.0.6(@listr2/manager@5.0.2(listr2@11.4.1))(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.17)(listr2@11.4.1)(yaml@2.9.1)
+        version: 8.0.6(@listr2/manager@5.0.2(listr2@12.1.0))(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.17)(listr2@12.1.0)(yaml@2.9.1)
       '@listr2/manager':
         specifier: ^5.0.2
-        version: 5.0.2(listr2@11.4.1)
+        version: 5.0.2(listr2@12.1.0)
       '@nestjs/common':
         specifier: ^12.6.3
         version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
@@ -294,8 +294,8 @@ importers:
         specifier: ^1.33.0
         version: 1.33.0
       listr2:
-        specifier: ^11.4.1
-        version: 11.4.1
+        specifier: ^12.1.0
+        version: 12.1.0
       lowlight:
         specifier: ^3.3.0
         version: 3.3.0
@@ -3258,6 +3258,10 @@ packages:
     resolution: {integrity: sha512-Mc8GEdPxl6b7bxFNwUJPOuGlrLSbnudPqF6F2EkgNr9dZQWezIrCfwywoGhy4eIdQvfJgbT7/rITN9S7uX89gQ==}
     engines: {node: '>=22.13.0'}
 
+  listr2@12.1.0:
+    resolution: {integrity: sha512-LuRHHFs8CxYqyiKtCno5sbKnYptxXcZ0InsEXNMilsjsV8zt4l4RCHBgmUtwqFxjHxfOFCEm/gvOaU30CjxO5Q==}
+    engines: {node: ^22.24.0 || ^24.24.0 || >=26.15.0}
+
   load-esm@1.0.3:
     resolution: {integrity: sha512-v5xlu8eHD1+6r8EHTg6hfmO97LN8ugKtiXcy5e6oN72iD2r6u0RPfLl6fxM+7Wnh2ZRq15o0russMst44WauPA==}
     engines: {node: '>=13.2.0'}
@@ -4929,9 +4933,9 @@ snapshots:
       '@fortawesome/fontawesome-free': 7.3.1
       svelte: 5.60.2(@typescript-eslint/types@8.75.0)
 
-  '@cenk1cenk2/oclif-common@8.0.6(@listr2/manager@5.0.2(listr2@11.4.1))(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.17)(listr2@11.4.1)(yaml@2.9.1)':
+  '@cenk1cenk2/oclif-common@8.0.6(@listr2/manager@5.0.2(listr2@12.1.0))(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.17)(listr2@12.1.0)(yaml@2.9.1)':
     dependencies:
-      '@listr2/manager': 5.0.2(listr2@11.4.1)
+      '@listr2/manager': 5.0.2(listr2@12.1.0)
       '@nestjs/common': 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
       '@nestjs/core': 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@oclif/core': 5.1.17
@@ -4939,7 +4943,7 @@ snapshots:
       cosmiconfig: 10.0.1
       dotenv: 18.0.10
       es-toolkit: 1.53.2
-      listr2: 11.4.1
+      listr2: 12.1.0
       reflect-metadata: 0.2.2
       yaml: 2.9.1
 
@@ -5368,9 +5372,9 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@listr2/manager@5.0.2(listr2@11.4.1)':
+  '@listr2/manager@5.0.2(listr2@12.1.0)':
     dependencies:
-      listr2: 11.4.1
+      listr2: 12.1.0
 
   '@listr2/prompt-adapter-inquirer@4.3.4(@inquirer/prompts@8.8.2(@types/node@26.6.12))(@types/node@26.6.12)(listr2@11.4.1)':
     dependencies:
@@ -7481,6 +7485,12 @@ snapshots:
     dependencies:
       cli-truncate: 6.2.0
       log-update: 8.0.0
+      wrap-ansi: 10.0.2
+
+  listr2@12.1.0:
+    dependencies:
+      cli-truncate: 6.2.0
+      signal-exit: 4.1.0
       wrap-ansi: 10.0.2
 
   load-esm@1.0.3: {}
