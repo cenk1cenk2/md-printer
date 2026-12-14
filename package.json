@@ -22,7 +22,7 @@
     "@types/node": "^26.6.11",
     "eslint": "^10.16.0",
     "eslint-plugin-svelte": "^3.24.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-svelte": "^4.2.0",
     "svelte-eslint-parser": "^1.13.0",
     "typescript": "^6.0.3"
