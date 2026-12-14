@@ -19,7 +19,7 @@
     "svelte"
   ],
   "dependencies": {
-    "@fontsource/montserrat": "^5.3.0"
+    "@fontsource/montserrat": "^5.3.1"
   },
   "peerDependencies": {
     "svelte": "^5.57.3"
