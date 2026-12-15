@@ -240,7 +240,7 @@ importers:
         specifier: ^12.6.3
         version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
       '@oclif/core':
-        specifier: ^5.1.15
+        specifier: ^5.1.17
         version: 5.1.17
       '@oclif/plugin-help':
         specifier: ^7.0.12
