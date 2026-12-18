@@ -267,7 +267,7 @@ importers:
         specifier: ^5.4.4
         version: 5.4.4
       chokidar:
-        specifier: ^6.0.0
+        specifier: ^6.0.1
         version: 6.0.1
       enhanced-resolve:
         specifier: ^5.27.2
@@ -345,7 +345,7 @@ importers:
         specifier: ^11.1.2
         version: 11.1.2
       rolldown:
-        specifier: ^1.4.0
+        specifier: ^1.5.0
         version: 1.5.1
       rxjs:
         specifier: ^7.8.2
