@@ -216,8 +216,8 @@ importers:
   packages/md-printer:
     dependencies:
       '@cenk1cenk2/md-printer-template-cv':
-        specifier: ^2.0.0
-        version: 2.0.0(svelte@5.61.1(@typescript-eslint/types@8.76.0))
+        specifier: ^2.1.1
+        version: 2.1.1(svelte@5.61.1(@typescript-eslint/types@8.76.0))
       '@cenk1cenk2/md-printer-template-default':
         specifier: workspace:^
         version: link:../../templates/default
@@ -231,8 +231,8 @@ importers:
         specifier: workspace:^
         version: link:../../templates/mail
       '@cenk1cenk2/oclif-common':
-        specifier: ^8.0.6
-        version: 8.0.6(@listr2/manager@5.0.2(listr2@12.1.0))(@nestjs/common@12.7.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.7.3(@nestjs/common@12.7.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.18)(listr2@12.1.0)(yaml@2.9.1)
+        specifier: ^8.0.7
+        version: 8.0.7(@listr2/manager@5.0.2(listr2@12.1.0))(@nestjs/common@12.7.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.7.3(@nestjs/common@12.7.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.18)(listr2@12.1.0)(yaml@2.9.1)
       '@listr2/manager':
         specifier: ^5.0.2
         version: 5.0.2(listr2@12.1.0)
@@ -578,8 +578,8 @@ packages:
       svelte-eslint-parser:
         optional: true
 
-  '@cenk1cenk2/md-printer-template-cv@2.0.0':
-    resolution: {integrity: sha512-GsE3YTZ4NLijwb8Xf2Af6pqjEHFedUkhsH3/5MzlBDKBBoRDF+ZXbe0xC3g8C5zeCWuGvlMZdlGzjPLjCXcDDA==}
+  '@cenk1cenk2/md-printer-template-cv@2.1.1':
+    resolution: {integrity: sha512-hkNLiRduT/Q768pXDbauLlErEZY6hWmlpBvhwns5jimj11914PCaifnbNFWRIYD1cgXvJkmuAKBb1ENI7nfL4g==}
     peerDependencies:
       svelte: ^5.57.3
 
@@ -588,8 +588,8 @@ packages:
     peerDependencies:
       svelte: ^5.57.3
 
-  '@cenk1cenk2/oclif-common@8.0.6':
-    resolution: {integrity: sha512-Nma4JB05mlX0rQUKvSWL44yY4XuDocay8DtPFgSqduhu84BCOQRR5enYI9cw1BiOGZqZ/X3GhTEyg8JOXcqTqg==}
+  '@cenk1cenk2/oclif-common@8.0.7':
+    resolution: {integrity: sha512-FBdd5YrOtPSUypm3+j7Pe/Ge7niRiq4HGHREFk+XW+8R6o4+CWxEpPCDKyQtqFd+/PCgG+q23boHiv/cDD005Q==}
     engines: {node: '>= 24'}
     peerDependencies:
       '@listr2/manager': '>= 4'
@@ -658,6 +658,10 @@ packages:
 
   '@fortawesome/fontawesome-free@7.3.1':
     resolution: {integrity: sha512-wmglKKPDIkgV3aWlZzWECCPoGIkYCulzBwxG9+w7rc5BGapZ6cPMpoPOT8k36J0Ni7PPX6c/rsoMWfS4d1MUMg==}
+    engines: {node: '>=6'}
+
+  '@fortawesome/free-brands-svg-icons@7.3.1':
+    resolution: {integrity: sha512-8eiNzycuFhy3mZsi5EVO8JpO3H8l7/kSCl4Gk4iUew9hJuzYFqAAD6kqgeEup3+YZ9hL+5cjjorGzrRLkYuURg==}
     engines: {node: '>=6'}
 
   '@fortawesome/free-solid-svg-icons@7.3.1':
@@ -2022,6 +2026,9 @@ packages:
     resolution: {integrity: sha512-/Tb/JcjK111nNScGob5MNtsntNM1aCNUDipB/TkwZFhyDrrE47SOx/18wF2bbjgc3ZzCSKW1T5nt5EbFoAz/Vg==}
     engines: {node: '>=4'}
     hasBin: true
+
+  date-fns@4.4.0:
+    resolution: {integrity: sha512-+1UMbeh68lH1SegH83CGWwpb6OHHbpSgr3+s5Eww5M4CAgswBpoWS0AjTOfEJ33HiYKz1hdj/KTFprzXHmq/6w==}
 
   debug@4.4.3:
     resolution: {integrity: sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==}
@@ -4535,10 +4542,12 @@ snapshots:
       - tsrs
       - typescript
 
-  '@cenk1cenk2/md-printer-template-cv@2.0.0(svelte@5.61.1(@typescript-eslint/types@8.76.0))':
+  '@cenk1cenk2/md-printer-template-cv@2.1.1(svelte@5.61.1(@typescript-eslint/types@8.76.0))':
     dependencies:
       '@fontsource/carlito': 5.3.1
+      '@fortawesome/free-brands-svg-icons': 7.3.1
       '@fortawesome/free-solid-svg-icons': 7.3.1
+      date-fns: 4.4.0
       svelte: 5.61.1(@typescript-eslint/types@8.76.0)
       svelte-fa: 4.0.4(svelte@5.61.1(@typescript-eslint/types@8.76.0))
 
@@ -4548,7 +4557,7 @@ snapshots:
       '@fortawesome/fontawesome-free': 7.3.1
       svelte: 5.61.1(@typescript-eslint/types@8.76.0)
 
-  '@cenk1cenk2/oclif-common@8.0.6(@listr2/manager@5.0.2(listr2@12.1.0))(@nestjs/common@12.7.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.7.3(@nestjs/common@12.7.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.18)(listr2@12.1.0)(yaml@2.9.1)':
+  '@cenk1cenk2/oclif-common@8.0.7(@listr2/manager@5.0.2(listr2@12.1.0))(@nestjs/common@12.7.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.7.3(@nestjs/common@12.7.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.18)(listr2@12.1.0)(yaml@2.9.1)':
     dependencies:
       '@listr2/manager': 5.0.2(listr2@12.1.0)
       '@nestjs/common': 12.7.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
@@ -4611,6 +4620,10 @@ snapshots:
   '@fortawesome/fontawesome-common-types@7.3.1': {}
 
   '@fortawesome/fontawesome-free@7.3.1': {}
+
+  '@fortawesome/free-brands-svg-icons@7.3.1':
+    dependencies:
+      '@fortawesome/fontawesome-common-types': 7.3.1
 
   '@fortawesome/free-solid-svg-icons@7.3.1':
     dependencies:
@@ -5847,6 +5860,8 @@ snapshots:
   crypto-js@3.3.0: {}
 
   cssesc@3.0.0: {}
+
+  date-fns@4.4.0: {}
 
   debug@4.4.3(supports-color@8.1.1):
     dependencies:
