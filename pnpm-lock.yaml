@@ -243,7 +243,7 @@ importers:
         specifier: ^5.1.17
         version: 5.1.18
       '@oclif/plugin-help':
-        specifier: ^7.0.12
+        specifier: ^7.0.13
         version: 7.0.14
       '@signpdf/placeholder-plain':
         specifier: ^4.1.0
@@ -360,7 +360,7 @@ importers:
         specifier: ^5.0.3
         version: 5.0.3
       svelte:
-        specifier: ^5.60.2
+        specifier: ^5.61.0
         version: 5.62.0(@typescript-eslint/types@8.76.0)
       tailwindcss:
         specifier: ^4.3.5
