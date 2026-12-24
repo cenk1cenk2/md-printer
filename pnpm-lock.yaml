@@ -232,13 +232,13 @@ importers:
         version: link:../../templates/mail
       '@cenk1cenk2/oclif-common':
         specifier: ^8.0.7
-        version: 8.0.7(@listr2/manager@5.0.2(listr2@12.1.0))(@nestjs/common@12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.7.4(@nestjs/common@12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.18)(listr2@12.1.0)(yaml@2.9.1)
+        version: 8.0.7(@listr2/manager@5.0.2(listr2@12.1.0))(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.18)(listr2@12.1.0)(yaml@2.9.1)
       '@listr2/manager':
         specifier: ^5.0.2
         version: 5.0.2(listr2@12.1.0)
       '@nestjs/common':
         specifier: ^12.7.0
-        version: 12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
+        version: 12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
       '@oclif/core':
         specifier: ^5.1.18
         version: 5.1.18
@@ -416,7 +416,7 @@ importers:
         version: 10.2.1
       oclif:
         specifier: ^6.0.20
-        version: 6.0.21(@types/node@26.6.12)(supports-color@8.1.1)
+        version: 6.0.22(@types/node@26.6.12)(supports-color@8.1.1)
       ts-node:
         specifier: ^10.9.2
         version: 10.9.2(@types/node@26.6.12)(typescript@6.0.3)
@@ -469,12 +469,12 @@ packages:
     resolution: {integrity: sha512-W8qHobioYECJiH7Z6VvkFhkvpFKvN0Uup4MMYvSdWypZvHyd2bmeRwjpI/UWPHOUbYgU6RzoW39pr5YTkloj5Q==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-cloudfront@3.1195.0':
-    resolution: {integrity: sha512-KLD4nagHkV/T9h48mbNr8ctkGhTiS0eX8V7TqRbq0c4IAM+6PHzk0W2T/s9YpSSttlXhuHocy9gwe+h/eR2DrA==}
+  '@aws-sdk/client-cloudfront@3.1196.0':
+    resolution: {integrity: sha512-AOH/EQ+h8LrksvWozKlnOWW32hUc53fVIMQ301I1QTCGs1g2w3gryMAoO3484Lz0Qi/ddQfjvCDpNO+CT9OSjg==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-s3@3.1195.0':
-    resolution: {integrity: sha512-Cz6IplxhQ3lwQfekNG/bHwugdMbVk29+GtSbPCFTGPVi18vMtnOFOmwxNjmo+d1HnKBnM5oVW7SyNFoa4B1c3A==}
+  '@aws-sdk/client-s3@3.1196.0':
+    resolution: {integrity: sha512-IeUUVp6eCWlPe14ZZlXlPYAvJC83VJxpFflzdJBqWHkQJ/p7WAfqpY31c8xA2onPlg//xNS/FnkvtEeAG/3rhA==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.982.2':
@@ -525,8 +525,8 @@ packages:
     resolution: {integrity: sha512-Qsy2NibCVCoacZk3thQzWJ9OIsec64cCRhH+6vO/ugqty71Km/w+vnqX4dcJzj6ExaTmE4C1t6qei8Xg6I0W7w==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/token-providers@3.1195.0':
-    resolution: {integrity: sha512-pnz9m6Q8Z14ebwEONxa1mbHt/uaYEYlg5Rqp7/LubdGjqsSrGql6y5TNTDNlCnee4eJfcEIPhWI6bQq6XwXZ3g==}
+  '@aws-sdk/token-providers@3.1196.0':
+    resolution: {integrity: sha512-Bywq3pfLSua+iSWROLZ4Xc4ZoMyNAg5xmWrjhRU/M3FG9/MQCys8+p11u8yd0r2GL6w0uysTTvSjBrbpfsOtVg==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/types@3.975.2':
@@ -971,15 +971,6 @@ packages:
       '@types/node':
         optional: true
 
-  '@inquirer/type@4.3.2':
-    resolution: {integrity: sha512-8qv52TJcz1pUvUcZ4VFJ2xSQQEI3DVbCUJFfVORQ6qAqgb8XaUuNZaZ6ET3D8p9ZBv2dWvNAKPamXNYk+o2vig==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
   '@inquirer/type@5.1.0':
     resolution: {integrity: sha512-6GiRugio+hNwfI5Y+qWSh0zYASS1lIHk375187xFJOQO6YDWOXaJH6ZlG+tVCGeRXL0OdGVpGy1UaG+jqKhVzQ==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
@@ -989,8 +980,8 @@ packages:
       '@types/node':
         optional: true
 
-  '@isaacs/nonrecursive-glob-match@1.1.9':
-    resolution: {integrity: sha512-uXuV6TxU6czn7KUFnzIMwFCv4WJjOQWFViuBHIagewb5IVG4wvziEE6PIecZ68onEFrvfIRFoI1CqsQrKnC3tA==}
+  '@isaacs/nonrecursive-glob-match@1.1.10':
+    resolution: {integrity: sha512-pQMvZGBgtTvvolXXMI9LP5wlvBWgSXYV9tsjn46E7oh6+LSm+xKCLwBEGblk6XUlyjcbKd1m4khoIwaiMCXs+w==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -1026,19 +1017,19 @@ packages:
     peerDependencies:
       listr2: ^12.0.0
 
-  '@listr2/prompt-adapter-inquirer@5.0.2':
-    resolution: {integrity: sha512-4spntPxKtOXQaxWfRfK5CUqNJD8zDouFtGhsshh/B04f0ycXWB1TLKYnInTfk18fFR1IHMcRgbPNnE49NTWh/g==}
+  '@listr2/prompt-adapter-inquirer@5.0.3':
+    resolution: {integrity: sha512-bKwpMl3J106JkHBfxOMjH9jc4Veffaai4WKsru0HklgmVta6t1ErP5eZUDO1xzFkj9hxur+hBc/pixiQvH9Z1A==}
     engines: {node: ^22.24.0 || ^24.24.0 || >=26.15.0}
     peerDependencies:
-      '@inquirer/prompts': '>= 3 < 9'
+      '@inquirer/prompts': '>= 3 < 11'
       listr2: ^12.0.0
 
   '@lukeed/csprng@1.1.0':
     resolution: {integrity: sha512-Z7C/xXCiGWsg0KuKsHTKJxbWhpI3Vs5GwLfOean7MGyVFGqdRgBbAjOCh6u4bbjPc/8MJ2pZmK/0DLdCbivLDA==}
     engines: {node: '>=8'}
 
-  '@nestjs/common@12.7.4':
-    resolution: {integrity: sha512-OFNqo1vixwomOt4TfQU2RPmBWsnduAQvokbe8iRc+FVQkY+GTdaM35aN10VqhkvdlM8TodLJdCCyCZ0Apa21/A==}
+  '@nestjs/common@12.7.6':
+    resolution: {integrity: sha512-axI2hJGeunoKLQl4NA2edD95sVsWueJF24IrWbXSzJ0qT96sAW/x3qutxds6DXDiQad/AKdRUg+QM+QAmgqIVw==}
     peerDependencies:
       class-transformer: '>=0.4.1'
       class-validator: '>=0.13.2'
@@ -1050,8 +1041,8 @@ packages:
       class-validator:
         optional: true
 
-  '@nestjs/core@12.7.4':
-    resolution: {integrity: sha512-iHG4IdVzFXtiXJAYtDPaPWGhj0nlNUXnTLCgbzdkHEqW5TLu1GWcI9GPVo/pf7T+U90aay7MjTUo9ou4PzR+4g==}
+  '@nestjs/core@12.7.6':
+    resolution: {integrity: sha512-m3Qi5Gmfp9fean2IuhSUHeemxPpYpmcrmRIXF3LYRpCMynFaWytJVhuIAJHrp68FswR2eQLPx0za619s391zgg==}
     engines: {node: '>= 20'}
     peerDependencies:
       '@nestjs/common': ^12.0.0
@@ -1091,8 +1082,8 @@ packages:
   '@oxc-project/types@0.163.0':
     resolution: {integrity: sha512-qhrnX/CaAe5hmDfzReWpZifJ7hJ7hfR4ChsDF355GjyoQAJjB2wXy5aFvJqpNCu1sEevUO45REl7JgtF1X+y8w==}
 
-  '@peculiar/utils@4.1.1':
-    resolution: {integrity: sha512-Iw+pcp/fKEmKFhM3GCBXWBnfI/KvgZiAnquogvkQf+ExvrVSaj6H0Exa3nU0LgyNRpgnOFyFFpm4T2jAcvbJ0Q==}
+  '@peculiar/utils@4.1.2':
+    resolution: {integrity: sha512-NODTr44vBjY3t2IUwmILdZMLSnR7xpHvtNz9gJahBNithhL0zfc8XVdoKVx5aAlbxy7REdwy4/of7IxXeVCCKg==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   '@pnpm/config.env-replace@1.1.0':
@@ -3204,8 +3195,8 @@ packages:
     resolution: {integrity: sha512-e5ISH9xMYU0DzrT+jl8q2ze9D6eWBto+I8CNpe+VI+K2J/F/k3PdkdTdz4wvGVH4NTpo+NRYTVIuMQEMMcsLqg==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  minimatch@11.0.21:
-    resolution: {integrity: sha512-MhIDAXkYLC3dd86HJ0tXjjwa1f0KqNG9God8K4clEF1RoSPN2ewMH9qbglXX2r/ik/S1ihBgFUWYVre2jwTpVg==}
+  minimatch@11.0.22:
+    resolution: {integrity: sha512-1/hfIjxy9W/DwrhEJSixQiEok82IMlLFK8Wsov3AkQrDz4nYD2jkRhSApxw0enJAodDGUf6Z14aS0IFj5f9SxA==}
     engines: {node: 20 || >=22}
 
   minimatch@5.1.9:
@@ -3300,8 +3291,8 @@ packages:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
     engines: {node: '>=12.20.0'}
 
-  oclif@6.0.21:
-    resolution: {integrity: sha512-z1As5bFOMDhHvZsFBpFbTUKc7+Gmw7OCR7EyycJSj4WXHyXOToaO4NUbnQfJNliF6ryyguqivrwPZbIEmT0zsQ==}
+  oclif@6.0.22:
+    resolution: {integrity: sha512-ubiUKNVtjI3YbA/YbApALN3o4QGRIqVvnqI0L0qG+MCdH5W+QgEg+cASjdCW0tVReV3H2Kx6vckFWMYww60MVw==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -3855,8 +3846,8 @@ packages:
   tiny-jsonc@1.0.2:
     resolution: {integrity: sha512-f5QDAfLq6zIVSyCZQZhhyl0QS6MvAyTxgz4X4x3+EoCktNWEYJ6PeoEA97fyb98njpBNNi88ybpD7m+BDFXaCw==}
 
-  tinybench@6.2.5:
-    resolution: {integrity: sha512-b/8GRMdnY4cqkfCLyaFpTGIv1qwfi3oT0mWaepwT++6Z/ZrYehNfZZ2JDKVLKGhNoEkS3IIB1ELtCT0XS5DtOA==}
+  tinybench@6.2.6:
+    resolution: {integrity: sha512-0VTuwLCnhglnPcrN1N4QAE2OIjYP25YJy6/o5YEYG6I9vrJ+z60WX4tLgozOyxo4M5P0XwLO/SnwPfH+mlR/Yg==}
     engines: {node: '>=20.0.0'}
 
   tinyexec@1.6.0:
@@ -4320,7 +4311,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-cloudfront@3.1195.0':
+  '@aws-sdk/client-cloudfront@3.1196.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
@@ -4331,7 +4322,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-s3@3.1195.0':
+  '@aws-sdk/client-s3@3.1196.0':
     dependencies:
       '@aws-sdk/checksums': 3.1003.0
       '@aws-sdk/core': 3.982.2
@@ -4426,7 +4417,7 @@ snapshots:
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/nested-clients': 3.998.10
-      '@aws-sdk/token-providers': 3.1195.0
+      '@aws-sdk/token-providers': 3.1196.0
       '@aws-sdk/types': 3.975.2
       '@smithy/core': 3.43.3
       '@smithy/types': 4.21.0
@@ -4468,7 +4459,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/token-providers@3.1195.0':
+  '@aws-sdk/token-providers@3.1196.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/nested-clients': 3.998.10
@@ -4506,7 +4497,7 @@ snapshots:
   '@cenk1cenk2/cz-cc@3.0.25(@types/node@26.6.12)':
     dependencies:
       '@inquirer/prompts': 10.0.2(@types/node@26.6.12)
-      '@listr2/prompt-adapter-inquirer': 5.0.2(@inquirer/prompts@10.0.2(@types/node@26.6.12))(@types/node@26.6.12)(listr2@12.1.0)
+      '@listr2/prompt-adapter-inquirer': 5.0.3(@inquirer/prompts@10.0.2(@types/node@26.6.12))(@types/node@26.6.12)(listr2@12.1.0)
       commitizen: 6.1.0(@types/node@26.6.12)
       conventional-commit-types: 3.0.0
       find-git-root: 1.1.0
@@ -4553,11 +4544,11 @@ snapshots:
       '@fortawesome/fontawesome-free': 7.3.1
       svelte: 5.63.0(@typescript-eslint/types@8.77.0)
 
-  '@cenk1cenk2/oclif-common@8.0.7(@listr2/manager@5.0.2(listr2@12.1.0))(@nestjs/common@12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.7.4(@nestjs/common@12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.18)(listr2@12.1.0)(yaml@2.9.1)':
+  '@cenk1cenk2/oclif-common@8.0.7(@listr2/manager@5.0.2(listr2@12.1.0))(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.18)(listr2@12.1.0)(yaml@2.9.1)':
     dependencies:
       '@listr2/manager': 5.0.2(listr2@12.1.0)
-      '@nestjs/common': 12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
-      '@nestjs/core': 12.7.4(@nestjs/common@12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/common': 12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
+      '@nestjs/core': 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@oclif/core': 5.1.18
       '@standard-schema/spec': 1.1.0
       cosmiconfig: 10.0.1
@@ -4586,7 +4577,7 @@ snapshots:
     dependencies:
       '@eslint/object-schema': 3.0.5
       debug: 4.4.3(supports-color@8.1.1)
-      minimatch: 11.0.21
+      minimatch: 11.0.22
     transitivePeerDependencies:
       - supports-color
 
@@ -4920,15 +4911,11 @@ snapshots:
     optionalDependencies:
       '@types/node': 26.6.12
 
-  '@inquirer/type@4.3.2(@types/node@26.6.12)':
-    optionalDependencies:
-      '@types/node': 26.6.12
-
   '@inquirer/type@5.1.0(@types/node@26.6.12)':
     optionalDependencies:
       '@types/node': 26.6.12
 
-  '@isaacs/nonrecursive-glob-match@1.1.9': {}
+  '@isaacs/nonrecursive-glob-match@1.1.10': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -4966,17 +4953,17 @@ snapshots:
     dependencies:
       listr2: 12.1.0
 
-  '@listr2/prompt-adapter-inquirer@5.0.2(@inquirer/prompts@10.0.2(@types/node@26.6.12))(@types/node@26.6.12)(listr2@12.1.0)':
+  '@listr2/prompt-adapter-inquirer@5.0.3(@inquirer/prompts@10.0.2(@types/node@26.6.12))(@types/node@26.6.12)(listr2@12.1.0)':
     dependencies:
       '@inquirer/prompts': 10.0.2(@types/node@26.6.12)
-      '@inquirer/type': 4.3.2(@types/node@26.6.12)
+      '@inquirer/type': 5.1.0(@types/node@26.6.12)
       listr2: 12.1.0
     transitivePeerDependencies:
       - '@types/node'
 
   '@lukeed/csprng@1.1.0': {}
 
-  '@nestjs/common@12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)':
+  '@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)':
     dependencies:
       '@standard-schema/spec': 1.1.0
       file-type: 22.3.0(supports-color@8.1.1)
@@ -4989,9 +4976,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@nestjs/core@12.7.4(@nestjs/common@12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2)':
+  '@nestjs/core@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2)':
     dependencies:
-      '@nestjs/common': 12.7.4(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
+      '@nestjs/common': 12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
       '@standard-schema/spec': 1.1.0
       fast-safe-stringify: 2.1.1
       iterare: 1.2.1
@@ -5014,7 +5001,7 @@ snapshots:
       get-package-type: 0.1.0
       indent-string: 4.0.0
       lilconfig: 3.1.5
-      minimatch: 11.0.21
+      minimatch: 11.0.22
       semver: 7.8.6
       string-width: 4.2.3
       supports-color: 8.1.1
@@ -5050,7 +5037,7 @@ snapshots:
 
   '@oxc-project/types@0.163.0': {}
 
-  '@peculiar/utils@4.1.1': {}
+  '@peculiar/utils@4.1.2': {}
 
   '@pnpm/config.env-replace@1.1.0': {}
 
@@ -5419,7 +5406,7 @@ snapshots:
       '@typescript-eslint/types': 8.77.0
       '@typescript-eslint/visitor-keys': 8.77.0
       debug: 4.4.3(supports-color@8.1.1)
-      minimatch: 11.0.21
+      minimatch: 11.0.22
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -5589,7 +5576,7 @@ snapshots:
 
   asn1js@4.1.0:
     dependencies:
-      '@peculiar/utils': 4.1.1
+      '@peculiar/utils': 4.1.2
 
   assertion-error@2.0.1: {}
 
@@ -6045,7 +6032,7 @@ snapshots:
       eslint: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
       eslint-import-context: 0.2.2(@typescript-eslint/utils@8.77.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(unrs-resolver@1.13.0)
       is-glob: 4.0.3
-      minimatch: 11.0.21
+      minimatch: 11.0.22
       semver: 7.8.6
       stable-hash-x: 0.2.0
       unrs-resolver: 1.13.0
@@ -6118,7 +6105,7 @@ snapshots:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       json-stable-stringify-without-jsonify: 1.0.1
-      minimatch: 11.0.21
+      minimatch: 11.0.22
       natural-compare: 1.4.0
       optionator: 0.9.4
     optionalDependencies:
@@ -7250,9 +7237,9 @@ snapshots:
 
   mimic-response@4.0.0: {}
 
-  minimatch@11.0.21:
+  minimatch@11.0.22:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.9
+      '@isaacs/nonrecursive-glob-match': 1.1.10
       brace-expansion: 5.1.6
 
   minimatch@5.1.9:
@@ -7326,10 +7313,10 @@ snapshots:
 
   obug@3.0.0: {}
 
-  oclif@6.0.21(@types/node@26.6.12)(supports-color@8.1.1):
+  oclif@6.0.22(@types/node@26.6.12)(supports-color@8.1.1):
     dependencies:
-      '@aws-sdk/client-cloudfront': 3.1195.0
-      '@aws-sdk/client-s3': 3.1195.0
+      '@aws-sdk/client-cloudfront': 3.1196.0
+      '@aws-sdk/client-s3': 3.1196.0
       '@inquirer/confirm': 3.2.0
       '@inquirer/input': 2.3.0
       '@inquirer/select': 2.5.0
@@ -7466,7 +7453,7 @@ snapshots:
   pkijs@4.0.1(asn1js@4.1.0):
     dependencies:
       '@noble/hashes': 2.5.1
-      '@peculiar/utils': 4.1.1
+      '@peculiar/utils': 4.1.2
       asn1js: 4.1.0
       bytestreamjs: 3.0.0
 
@@ -8019,7 +8006,7 @@ snapshots:
 
   tiny-jsonc@1.0.2: {}
 
-  tinybench@6.2.5: {}
+  tinybench@6.2.6: {}
 
   tinyexec@1.6.0: {}
 
@@ -8295,7 +8282,7 @@ snapshots:
       obug: 3.0.0
       picomatch: 4.0.7
       std-env: 4.3.0
-      tinybench: 6.2.5
+      tinybench: 6.2.6
       tinyexec: 1.6.0
       tinyglobby: 0.2.17
       vite: 8.4.5(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
