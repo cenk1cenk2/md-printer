@@ -237,7 +237,7 @@ importers:
         specifier: ^5.0.2
         version: 5.0.2(listr2@12.1.0)
       '@nestjs/common':
-        specifier: ^12.7.2
+        specifier: ^12.7.3
         version: 12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
       '@oclif/core':
         specifier: ^5.1.18
@@ -288,7 +288,7 @@ importers:
         specifier: ^11.13.0
         version: 11.13.0
       i18next:
-        specifier: ^27.2.13
+        specifier: ^27.2.15
         version: 27.2.16(typescript@6.0.3)
       lightningcss:
         specifier: ^1.33.0
