@@ -360,7 +360,7 @@ importers:
         specifier: ^5.0.3
         version: 5.0.3
       svelte:
-        specifier: ^5.61.1
+        specifier: ^5.62.0
         version: 5.63.0(@typescript-eslint/types@8.77.0)
       tailwindcss:
         specifier: ^4.3.5
