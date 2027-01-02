@@ -190,7 +190,7 @@ importers:
         version: 3.0.26(@types/node@26.6.12)
       '@cenk1cenk2/eslint-config':
         specifier: ^3.4.24
-        version: 3.4.24(@typescript-eslint/utils@8.79.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-plugin-svelte@3.24.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3)))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(svelte-eslint-parser@1.13.0(svelte@5.64.0(@typescript-eslint/types@8.79.0)))(typescript@6.0.3)
+        version: 3.4.24(@typescript-eslint/utils@8.79.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-plugin-svelte@3.26.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3)))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(svelte-eslint-parser@1.13.0(svelte@5.64.0(@typescript-eslint/types@8.79.0)))(typescript@6.0.3)
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -199,7 +199,7 @@ importers:
         version: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
       eslint-plugin-svelte:
         specifier: ^3.24.1
-        version: 3.24.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))
+        version: 3.26.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))
       prettier:
         specifier: ^3.10.3
         version: 3.10.3
@@ -232,7 +232,7 @@ importers:
         version: link:../../templates/mail
       '@cenk1cenk2/oclif-common':
         specifier: ^8.0.7
-        version: 8.0.7(@listr2/manager@5.0.2(listr2@12.1.0))(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.20)(listr2@12.1.0)(yaml@2.9.1)
+        version: 8.0.7(@listr2/manager@5.0.2(listr2@12.1.0))(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.21)(listr2@12.1.0)(yaml@2.9.1)
       '@listr2/manager':
         specifier: ^5.0.2
         version: 5.0.2(listr2@12.1.0)
@@ -241,10 +241,10 @@ importers:
         version: 12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
       '@oclif/core':
         specifier: ^5.1.20
-        version: 5.1.20
+        version: 5.1.21
       '@oclif/plugin-help':
         specifier: ^7.0.16
-        version: 7.0.16
+        version: 7.0.17
       '@signpdf/placeholder-plain':
         specifier: ^4.1.0
         version: 4.1.0(pdfkit@0.10.0)
@@ -416,7 +416,7 @@ importers:
         version: 10.2.1
       oclif:
         specifier: ^6.0.22
-        version: 6.0.22(@types/node@26.6.12)(supports-color@8.1.1)
+        version: 6.0.23(@types/node@26.6.12)(supports-color@8.1.1)
       ts-node:
         specifier: ^10.9.2
         version: 10.9.2(@types/node@26.6.12)(typescript@6.0.3)
@@ -980,8 +980,8 @@ packages:
       '@types/node':
         optional: true
 
-  '@isaacs/nonrecursive-glob-match@1.1.14':
-    resolution: {integrity: sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==}
+  '@isaacs/nonrecursive-glob-match@1.1.15':
+    resolution: {integrity: sha512-k5L4bTNYePBv0vodIwXOLYyhJRHKI+V0imNgqVNZSAPf7m7Lsrt+4LwmiPAUAkFeNl/d5/V9c59S/IPSreedNg==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -1063,12 +1063,12 @@ packages:
     resolution: {integrity: sha512-mhnBGOEFngMqupzVZ3fN0kiDrb5SMM9mXnG3FE4FlUSR+wRlaUr1P5GGvTc7aaiZfW5ZtDwPMILuy7IyNpIE4g==}
     engines: {node: '>= 20.19.0'}
 
-  '@oclif/core@5.1.20':
-    resolution: {integrity: sha512-rNDBHedPqEQv4ywaj9lCOURroG+VN7gduvVpXNADECYPpXMkYPSj23wF7WN2Fto8mbrAXm0s//hYbIMI3so7tg==}
+  '@oclif/core@5.1.21':
+    resolution: {integrity: sha512-JIGXD2hNVH4nPOVYoxu/jFYepSbwDnbv9TpWXXjYZxbA92AhkRetjSYwqKJiAWSTaDbg8QVI5xTqpxPxgR7Dpg==}
     engines: {node: '>=22.0.0'}
 
-  '@oclif/plugin-help@7.0.16':
-    resolution: {integrity: sha512-wVbeYWfBsv6Oe5+pVEweVMHUiaY0BN98liGQcV0wXsU2CaNC0M2ne3LJazqoCoUeeE8ZN5NrfVKX6S9HdyhO0w==}
+  '@oclif/plugin-help@7.0.17':
+    resolution: {integrity: sha512-9kLhx2moyw/H/ifg8J1dYLe2d4sIdYFrpbs7/bn8ssQkJqYCTRksm5vyJI4Nb3y15qj901yNFDxLRE5mQ5yJEA==}
     engines: {node: '>=22.0.0'}
 
   '@oclif/plugin-not-found@4.0.15':
@@ -2175,8 +2175,8 @@ packages:
   es-module-lexer@2.3.2:
     resolution: {integrity: sha512-poHGpORABojJJucnV9KbOavETW8lBVnphkW77ER5/BQ5Fz7oXSoCNek7IH3vR5nRjdsEz926ibFYX8KtLQmdyw==}
 
-  es-module-lexer@3.0.6:
-    resolution: {integrity: sha512-dxejjGGOnn4W1HOwgTTXHJS6aFcjtxe78wgC5RqzukY/OtlU7xkXmWN0EwNfYvMO1obVaWVrghLsyqm8ego/qw==}
+  es-module-lexer@3.0.7:
+    resolution: {integrity: sha512-Kuqmt53ASbEqxgVwuD4KIXA45mXzUFVl4s1/f1B9ppVFaiM/BFmURiIoKi17E08NzRf6voUcRZQyYJ/faJcnBw==}
 
   es-object-atoms@1.1.2:
     resolution: {integrity: sha512-HWcBoN6NileqtSydK2FqHbS/LoDd2pqrnQHLyJzBj4kOp/ky2MWMN694xOfkK8/SnUsW2DH7EfyVlydKCsm1Zw==}
@@ -2242,8 +2242,8 @@ packages:
       eslint-import-resolver-node:
         optional: true
 
-  eslint-plugin-svelte@3.24.1:
-    resolution: {integrity: sha512-XYzp318u8UkDH4ZdRkdSomOYnwMTeJP2Zw9u6DuBj3mViFZD8zS+mhfTYq34plm3SH9eF7ZaiYJfQYq2xMhPHg==}
+  eslint-plugin-svelte@3.26.0:
+    resolution: {integrity: sha512-6qftJH6E776MA80Dqkbxcbg1nE8mn/YqIzEJhM+204NxgQe3sVKSwghCUczLcDM8BMBlX0XNnq6tNFLd5KX8mA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.1 || ^9.0.0 || ^10.0.0
@@ -3203,8 +3203,8 @@ packages:
     resolution: {integrity: sha512-e5ISH9xMYU0DzrT+jl8q2ze9D6eWBto+I8CNpe+VI+K2J/F/k3PdkdTdz4wvGVH4NTpo+NRYTVIuMQEMMcsLqg==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  minimatch@11.0.31:
-    resolution: {integrity: sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==}
+  minimatch@11.0.33:
+    resolution: {integrity: sha512-c3tJtUdqWVMukGJK5Zuw5Ch4dWm3iUYV6+dnHEiAoXedMbXpXBJiP21ZOiUOlYQmsgvORlVZih5gVlDqGQ0ddw==}
     engines: {node: 20 || >=22}
 
   minimatch@5.1.9:
@@ -3299,8 +3299,8 @@ packages:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
     engines: {node: '>=12.20.0'}
 
-  oclif@6.0.22:
-    resolution: {integrity: sha512-ubiUKNVtjI3YbA/YbApALN3o4QGRIqVvnqI0L0qG+MCdH5W+QgEg+cASjdCW0tVReV3H2Kx6vckFWMYww60MVw==}
+  oclif@6.0.23:
+    resolution: {integrity: sha512-5uWD+Ep5EiDZVn374sHkJiP+zIjHPTnyTM3tuRP5Iy9pg9NPsZ064XKlM4kdl2IVj75pXTc6Vje0e3VmkX5RZw==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -4515,7 +4515,7 @@ snapshots:
       - '@types/node'
       - babel-plugin-macros
 
-  '@cenk1cenk2/eslint-config@3.4.24(@typescript-eslint/utils@8.79.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-plugin-svelte@3.24.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3)))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(svelte-eslint-parser@1.13.0(svelte@5.64.0(@typescript-eslint/types@8.79.0)))(typescript@6.0.3)':
+  '@cenk1cenk2/eslint-config@3.4.24(@typescript-eslint/utils@8.79.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-plugin-svelte@3.26.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3)))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(svelte-eslint-parser@1.13.0(svelte@5.64.0(@typescript-eslint/types@8.79.0)))(typescript@6.0.3)':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       '@stylistic/eslint-plugin': 6.1.2(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
@@ -4527,7 +4527,7 @@ snapshots:
       load-tsconfig: 0.2.5
       typescript-eslint: 8.79.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
     optionalDependencies:
-      eslint-plugin-svelte: 3.24.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))
+      eslint-plugin-svelte: 3.26.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))
       svelte-eslint-parser: 1.13.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))
     transitivePeerDependencies:
       - '@typescript-eslint/utils'
@@ -4553,12 +4553,12 @@ snapshots:
       '@fortawesome/fontawesome-free': 7.3.1
       svelte: 5.64.0(@typescript-eslint/types@8.79.0)
 
-  '@cenk1cenk2/oclif-common@8.0.7(@listr2/manager@5.0.2(listr2@12.1.0))(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.20)(listr2@12.1.0)(yaml@2.9.1)':
+  '@cenk1cenk2/oclif-common@8.0.7(@listr2/manager@5.0.2(listr2@12.1.0))(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2))(@oclif/core@5.1.21)(listr2@12.1.0)(yaml@2.9.1)':
     dependencies:
       '@listr2/manager': 5.0.2(listr2@12.1.0)
       '@nestjs/common': 12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
       '@nestjs/core': 12.8.0(@nestjs/common@12.8.0(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(reflect-metadata@0.2.2)(rxjs@7.8.2)
-      '@oclif/core': 5.1.20
+      '@oclif/core': 5.1.21
       '@standard-schema/spec': 1.1.0
       cosmiconfig: 10.0.1
       dotenv: 18.0.10
@@ -4586,7 +4586,7 @@ snapshots:
     dependencies:
       '@eslint/object-schema': 3.0.5
       debug: 4.4.3(supports-color@8.1.1)
-      minimatch: 11.0.31
+      minimatch: 11.0.33
     transitivePeerDependencies:
       - supports-color
 
@@ -4924,7 +4924,7 @@ snapshots:
     optionalDependencies:
       '@types/node': 26.6.12
 
-  '@isaacs/nonrecursive-glob-match@1.1.14': {}
+  '@isaacs/nonrecursive-glob-match@1.1.15': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -4998,7 +4998,7 @@ snapshots:
 
   '@noble/hashes@2.5.1': {}
 
-  '@oclif/core@5.1.20':
+  '@oclif/core@5.1.21':
     dependencies:
       ansi-escapes: 4.3.2
       ansis: 3.17.0
@@ -5009,7 +5009,7 @@ snapshots:
       get-package-type: 0.1.0
       indent-string: 4.0.0
       lilconfig: 3.1.5
-      minimatch: 11.0.31
+      minimatch: 11.0.33
       semver: 7.8.6
       string-width: 4.2.3
       supports-color: 8.1.1
@@ -5019,14 +5019,14 @@ snapshots:
       wrap-ansi: 7.0.0
       wsl-utils: 0.4.0
 
-  '@oclif/plugin-help@7.0.16':
+  '@oclif/plugin-help@7.0.17':
     dependencies:
-      '@oclif/core': 5.1.20
+      '@oclif/core': 5.1.21
 
   '@oclif/plugin-not-found@4.0.15(@types/node@26.6.12)':
     dependencies:
       '@inquirer/prompts': 7.10.1(@types/node@26.6.12)
-      '@oclif/core': 5.1.20
+      '@oclif/core': 5.1.21
       ansis: 3.17.0
       fast-levenshtein: 3.0.0
     transitivePeerDependencies:
@@ -5034,7 +5034,7 @@ snapshots:
 
   '@oclif/plugin-warn-if-update-available@4.0.5(supports-color@8.1.1)':
     dependencies:
-      '@oclif/core': 5.1.20
+      '@oclif/core': 5.1.21
       ansis: 3.17.0
       debug: 4.4.3(supports-color@8.1.1)
       lodash: 4.18.1
@@ -5412,7 +5412,7 @@ snapshots:
       '@typescript-eslint/types': 8.79.0
       '@typescript-eslint/visitor-keys': 8.79.0
       debug: 4.4.3(supports-color@8.1.1)
-      minimatch: 11.0.31
+      minimatch: 11.0.33
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.1(typescript@6.0.3)
@@ -5985,7 +5985,7 @@ snapshots:
 
   es-module-lexer@2.3.2: {}
 
-  es-module-lexer@3.0.6: {}
+  es-module-lexer@3.0.7: {}
 
   es-object-atoms@1.1.2:
     dependencies:
@@ -6033,11 +6033,11 @@ snapshots:
       cjs-module-lexer: 2.3.0
       comment-parser: 1.5.0
       debug: 4.4.3(supports-color@8.1.1)
-      es-module-lexer: 3.0.6
+      es-module-lexer: 3.0.7
       eslint: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
       eslint-import-context: 0.2.2(@typescript-eslint/utils@8.79.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(unrs-resolver@1.13.0)
       is-glob: 4.0.3
-      minimatch: 11.0.31
+      minimatch: 11.0.33
       semver: 7.8.6
       stable-hash-x: 0.2.0
       unrs-resolver: 1.13.0
@@ -6047,7 +6047,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-svelte@3.24.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3)):
+  eslint-plugin-svelte@3.26.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3)):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       '@jridgewell/sourcemap-codec': 1.6.0
@@ -6110,7 +6110,7 @@ snapshots:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       json-stable-stringify-without-jsonify: 1.0.1
-      minimatch: 11.0.31
+      minimatch: 11.0.33
       natural-compare: 1.4.0
       optionator: 0.9.4
     optionalDependencies:
@@ -7245,9 +7245,9 @@ snapshots:
 
   mimic-response@4.0.0: {}
 
-  minimatch@11.0.31:
+  minimatch@11.0.33:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.14
+      '@isaacs/nonrecursive-glob-match': 1.1.15
       brace-expansion: 5.1.6
 
   minimatch@5.1.9:
@@ -7321,15 +7321,15 @@ snapshots:
 
   obug@3.0.0: {}
 
-  oclif@6.0.22(@types/node@26.6.12)(supports-color@8.1.1):
+  oclif@6.0.23(@types/node@26.6.12)(supports-color@8.1.1):
     dependencies:
       '@aws-sdk/client-cloudfront': 3.1200.0
       '@aws-sdk/client-s3': 3.1200.0
       '@inquirer/confirm': 3.2.0
       '@inquirer/input': 2.3.0
       '@inquirer/select': 2.5.0
-      '@oclif/core': 5.1.20
-      '@oclif/plugin-help': 7.0.16
+      '@oclif/core': 5.1.21
+      '@oclif/plugin-help': 7.0.17
       '@oclif/plugin-not-found': 4.0.15(@types/node@26.6.12)
       '@oclif/plugin-warn-if-update-available': 4.0.5(supports-color@8.1.1)
       ansis: 3.17.0
